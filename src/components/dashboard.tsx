@@ -6,6 +6,7 @@ import { OTHER_NAME } from "@/lib/languages";
 import { extKey } from "@/lib/path";
 import type { FileStat, GroupBy, LangRow, TreeNode } from "@/lib/types";
 import { Dispatch, Fragment, SetStateAction, useMemo, useState } from "react";
+import ExportMenu from "./export-menu";
 import LanguageBar from "./language-bar";
 
 const panel = "rounded-2xl border border-line bg-panel shadow-xs transition-all";
@@ -205,6 +206,8 @@ export default function Dashboard({
                                         {allLangsOn ? "Deselect all" : "Select all"}
                                     </button>
                                 )}
+
+                                <ExportMenu view={{ name, groupBy, rows, offLangs, total, otherRows, otherOpen }} />
                             </div>
                         </div>
 
