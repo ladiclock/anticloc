@@ -22,7 +22,7 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
     title: "Anticloc",
     description:
-        "Analyze lines of code, comments, and blank space across any public Git repository or local zip archive.",
+        "Analyze code, comments, and blank lines across public Git repositories, local archives, and folders. All code analysis runs client-side in your browser.",
     keywords: ["line counter", "cloc", "code metrics", "repository analyzer", "git stats"],
     manifest: "/manifest.json",
     icons: {

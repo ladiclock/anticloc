@@ -1,14 +1,18 @@
 # Anticloc
 
-Instant code, comment, and blank line statistics for any Git repository or zip archive.
+Instant code, comment, and blank line statistics for any Git repository, archive, or local folder.
 
-Point Anticloc at a public repository on GitHub, GitLab, or Bitbucket, or upload a local `.zip` archive, and get a clear breakdown of what's inside. Explore the interactive file tree, drill into folders, include or exclude specific paths, and filter by programming language to see how your codebase is distributed.
+Point Anticloc at a public repository on GitHub, GitLab, or Bitbucket, upload a local archive, or select an entire folder from your device. Get a clear breakdown of what's inside. Explore the interactive file tree, drill into folders, include or exclude specific paths, and filter by programming language to see how your codebase is distributed.
+
+**All code analysis happens directly in your browser (client-side).** Remote repositories are downloaded before being analyzed, while local archives and folders are read directly from your device. Your code is never uploaded to a server for analysis.
 
 ## ✨ Features
 
-- **📦 Dual Input Methods:** Scan any public Git repository (GitHub, GitLab, Bitbucket) or upload local `.zip` archives.
+- **📦 Multiple Input Methods:** Scan public Git repositories (GitHub, GitLab, Bitbucket), upload local archives (`.zip`, `.tar`, `.tar.gz`, `.tgz`, `.gz`), or select entire local folders.
+- **⚡ Client-Side Analysis:** All code analysis runs directly in your browser. Remote repositories are downloaded first, while local files are read directly from your device.
 - **🌳 Interactive File Tree:** Navigate through your repository hierarchy, drill down into folders, and toggle specific paths on or off dynamically.
-- **🎨 Granular Language Filtering:** Breakdown code metrics by programming language with instant toggle selectors and distribution bars.
+- **🎨 Granular Language Filtering:** Break down code metrics by programming language with instant toggle selectors and distribution bars.
+- **🖱️ Drag & Drop Support:** Drop archives or folders directly into the application to start analyzing.
 
 ## 🚀 Getting Started
 

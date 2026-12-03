@@ -10,7 +10,7 @@
     --soft: oklch(0.54 0.016 252);
     --line: oklch(0.925 0.006 250);
     --line-subtle: oklch(0.965 0.004 250);
-    --code: oklch(0.52 0.19 295);
+    --code: oklch(0.52 0.19 285);
     --code-soft: oklch(0.52 0.19 295 / 0.1);
     --comment: oklch(0.75 0.16 75);
     --blank: oklch(0.7 0.012 250);
@@ -25,7 +25,7 @@
     --soft: oklch(0.69 0.014 252);
     --line: oklch(0.28 0.012 255);
     --line-subtle: oklch(0.235 0.01 255);
-    --code: oklch(0.72 0.15 297);
+    --code: oklch(0.72 0.15 287);
     --code-soft: oklch(0.72 0.15 297 / 0.15);
     --comment: oklch(0.81 0.165 82);
     --blank: oklch(0.54 0.015 252);

@@ -275,19 +275,9 @@ export default function Page() {
 
                     {!hasResults && (
                         <p className="text-soft mx-auto mb-8 max-w-xl text-base leading-relaxed">
-                            Analyze lines of code, comments, and blank space across any public Git repository or local{" "}
-                            <code className="border-line bg-panel text-ink rounded-md border px-1.5 py-0.5 font-mono text-xs font-semibold">
-                                .zip
-                            </code>
-                            {" / "}
-                            <code className="border-line bg-panel text-ink rounded-md border px-1.5 py-0.5 font-mono text-xs font-semibold">
-                                .tar
-                            </code>
-                            {" / "}
-                            <code className="border-line bg-panel text-ink rounded-md border px-1.5 py-0.5 font-mono text-xs font-semibold">
-                                .tgz
-                            </code>{" "}
-                            archive with instantaneous depth.
+                            Analyze lines of code, comments, and blank space across public Git repositories or local
+                            archives and folders. All analysis happens directly in your browser. Remote repositories are
+                            downloaded first, while local files are read directly from your device.
                         </p>
                     )}
 
@@ -440,11 +430,15 @@ export default function Page() {
                         <div className="text-soft mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs">
                             <span className="flex items-center gap-1.5">
                                 <span className="bg-code size-1.5 rounded-full" />
-                                Supports GitHub, GitLab, Bitbucket &amp; public Git URLs
+                                Supports GitHub, GitLab, Bitbucket & public Git URLs
                             </span>
                             <span className="flex items-center gap-1.5">
                                 <span className="bg-soft size-1.5 rounded-full" />
-                                Filterable by language &amp; directory hierarchy
+                                Supports archives & local folders
+                            </span>
+                            <span className="flex items-center gap-1.5">
+                                <span className="bg-soft size-1.5 rounded-full" />
+                                All analysis runs client-side
                             </span>
                         </div>
                     )}
