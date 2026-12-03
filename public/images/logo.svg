@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Binary tile</title>
+  <defs>
+    <path id="one" d="M-13 -17 L4 -30 V30 M-13 30 H19"/>
+    <rect id="zero" x="-19" y="-30" width="38" height="60" rx="12"/>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="#2b1b4d"/>
+
+  <rect x="266" y="56" width="76" height="400" rx="38" fill="#432c73"/>
+
+  <g fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#ffc857">
+      <use href="#one" x="304" y="112"/>
+      <use href="#zero" x="304" y="208"/>
+      <use href="#one" x="304" y="304"/>
+      <use href="#one" x="304" y="400"/>
+    </g>
+    <g stroke="#ff7a6b">
+      <use href="#zero" x="208" y="112"/>
+      <use href="#one" x="208" y="304"/>
+      <use href="#zero" x="400" y="208"/>
+      <use href="#zero" x="112" y="304"/>
+    </g>
+    <g stroke="#8d72c9">
+      <use href="#one" x="112" y="208"/>
+      <use href="#one" x="208" y="400"/>
+      <use href="#zero" x="400" y="320"/>
+    </g>
+  </g>
+
+  <g fill="#ffc857">
+    <rect x="100" y="100" width="24" height="24" rx="6"/>
+    <rect x="196" y="196" width="24" height="24" rx="6" opacity="0.6"/>
+    <rect x="388" y="100" width="24" height="24" rx="6" opacity="0.35"/>
+    <rect x="100" y="388" width="24" height="24" rx="6" opacity="0.35"/>
+    <rect x="388" y="400" width="24" height="24" rx="6" opacity="0.6"/>
+  </g>
+</svg>
